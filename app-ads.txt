@@ -1,3 +1,4 @@
 # Angler's Rest - authorized ad sellers (app-ads.txt)
-# The AdMob line goes here once the AdMob account exists. It looks like:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# AdMob (Google) is the only ad seller.
+# (the line below is from AdMob, 2026-12-07)
+google.com, pub-1814549791451517, DIRECT, f08c47fec0942fa0
