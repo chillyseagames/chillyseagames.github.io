@@ -97,6 +97,17 @@ p .it { vertical-align: middle; }
 .play.first:hover { background: var(--peach); color: #24132e; }
 .facts { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 26px 34px; }
 .facts img { margin-bottom: 8px; }
+.show { display: grid; gap: 34px 56px; margin-top: 40px; }
+.show .facts { margin: 0; align-content: center; }
+.film { position: relative; width: 315px; height: 560px; max-width: 100%; margin: 3px auto; background: var(--deep) var(--pic) center / 1280px 560px no-repeat; image-rendering: pixelated; box-shadow: 0 -3px 0 var(--line), 0 3px 0 var(--line), -3px 0 0 var(--line), 3px 0 0 var(--line); }
+.film a { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 16px 22px; color: var(--ink); text-decoration: none; background: linear-gradient(rgba(13, 13, 30, 0) 55%, rgba(13, 13, 30, .92) 86%); }
+.film b { font-size: 22px; line-height: 1.3; }
+.film small { font-size: 15px; color: var(--soft); }
+.film .go { position: absolute; left: 50%; top: 76%; width: 84px; height: 66px; transform: translate(-50%, -50%); background: var(--gold); box-shadow: 0 -3px 0 #a86a1c, 0 3px 0 #a86a1c, -3px 0 0 #a86a1c, 3px 0 0 #a86a1c; }
+.film .go::after { content: ""; position: absolute; left: 32px; top: 18px; border-left: 25px solid #24132e; border-top: 15px solid transparent; border-bottom: 15px solid transparent; }
+.film a:hover .go { background: var(--peach); }
+.film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (min-width: 860px) { .show { grid-template-columns: 321px 1fr; } .show .facts { grid-template-columns: 1fr; gap: 34px; } .show .facts p { max-width: 52ch; } }
 
 /* Lists of things with a picture */
 ul.cards, ul.tiles, ul.beasts, ul.signs, ul.ranks, ul.has, ul.three { list-style: none; padding: 0; margin: 0 0 14px; }

@@ -1,5 +1,5 @@
 // The guide works without any of this. With it there's a search, a menu on a phone, your own number on a skill's lamps,
-// and a choice among the spells. Nothing is sent anywhere: your numbers stay in your own browser.
+// and a choice among the spells. Nothing is sent anywhere: your numbers stay in your own browser. (The trailer comes from YouTube, when it's asked for.)
 (function () {
 	"use strict";
 	var $ = function (s, from) { return (from || document).querySelector(s); };
@@ -94,6 +94,23 @@
 		ladder.classList.add("yours");
 		show();
 	}
+
+	// --- The trailer: YouTube is asked for it only when somebody presses play
+	all(".film").forEach(function (film) {
+		$("a", film).addEventListener("click", function (e) {
+			if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+			e.preventDefault();
+			var f = document.createElement("iframe");
+			f.src = "https://www.youtube-nocookie.com/embed/" + film.dataset.film + "?autoplay=1&playsinline=1&rel=0";
+			f.title = "The trailer of The Last Lantern";
+			f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+			f.allowFullscreen = true;
+			f.referrerPolicy = "strict-origin-when-cross-origin";
+			film.textContent = "";
+			film.appendChild(f);
+			f.focus();
+		});
+	});
 
 	// --- Which spells
 	var spells = $("#spells"), pick = $(".pick");
