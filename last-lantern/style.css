@@ -146,6 +146,7 @@ ul.cards, ul.tiles, ul.beasts, ul.signs, ul.ranks, ul.has, ul.three { list-style
 .ranks { display: flex; flex-wrap: wrap; gap: 6px 26px; }
 .ranks li { margin: 0; }
 .ranks b { color: var(--gold); }
+.show + .say { margin-top: 36px; }
 .split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0 56px; }
 .list { border-collapse: collapse; width: 100%; margin: 0 0 20px; font-variant-numeric: tabular-nums; }
 .list th, .list td { text-align: left; vertical-align: middle; padding: 9px 16px 9px 0; border-bottom: 1px solid var(--line); }
